@@ -1,1 +1,1 @@
-# student-resut-management-system
+# student-result-management-system
